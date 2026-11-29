@@ -17,7 +17,7 @@
 | ArtResources | 외부 에셋 |
 
 <!-- 문서 관계도
-상위 문서: AGENTS.md
+상위 문서: docs/documentation/00-start.md
 문서 역할: Folders and shared systems
 하위 문서 1: docs/documentation/09-environment.md
 문서 역할 1: Unity version and third-party assets

@@ -49,7 +49,7 @@ node docs/documentation/maintenance/refresh.mjs status
 - For a request limited to refreshing documentation, avoid unsolicited game-code changes and do not create an automatic commit. Report the results and unverified items.
 
 <!-- 문서 관계도
-상위 문서: AGENTS.md
+상위 문서: docs/documentation/00-start.md
 문서 역할: Source, verification, and publishing
 하위 문서 1: docs/documentation/11-update-history.md
 문서 역할 1: Verification baseline and revision history

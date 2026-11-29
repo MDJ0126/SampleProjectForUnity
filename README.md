@@ -131,7 +131,7 @@ flowchart TB
 게임별 행동 해석과 분리한 호환 모델 통신·설정별 동시 호출 제한을 제공합니다. [로컬·원격 연결과 정리 계약](docs/documentation/28-agent-models.md)을 확인하세요.
 
 <!-- 문서 관계도
-상위 문서: AGENTS.md
+상위 문서: docs/documentation/00-start.md
 문서 역할: 프로젝트 소개와 문서 진입점을 확인합니다.
 -->
 

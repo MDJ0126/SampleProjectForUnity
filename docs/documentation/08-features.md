@@ -26,7 +26,7 @@
 전투와 Behavior·장비 예제는 [공통 전투](27-developed-combat.md), 실제 검사 근거는 docs/verification/combat에서 확인합니다.
 
 <!-- 문서 관계도
-상위 문서: AGENTS.md
+상위 문서: docs/documentation/00-start.md
 문서 역할: Implemented features and source references
 하위 문서 1: docs/documentation/26-developed-scene-ui.md
 문서 역할 1: Initialization and screen transitions

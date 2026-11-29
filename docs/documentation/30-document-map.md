@@ -7,7 +7,7 @@
 문서 계층은 [AGENTS.md 원문](../../AGENTS.md)와 각 Markdown 하단의 관계도 주석에서 관리합니다.
 
 <!-- 문서 관계도
-상위 문서: AGENTS.md
+상위 문서: docs/documentation/00-start.md
 문서 역할: 주제별 가이드를 관계도에서 찾아 원문을 엽니다.
 -->
 
