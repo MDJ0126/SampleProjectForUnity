@@ -1,4 +1,5 @@
-import {stripMarkdownTree} from '../../tools/markdown-tree.mjs';
+import {readMarkdownTree,stripMarkdownTree} from '../../tools/markdown-tree.mjs';
+import {readMarkdownTags,stripMarkdownTags} from '../../tools/markdown-tags.mjs';
 import { readdir, readFile, writeFile, access } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -97,20 +98,37 @@ const instructionsSource = await readFile(resolve(root, instructionsFile), 'utf8
 const markdownSources = new Map(await Promise.all(files.map(async file => [file, await readFile(resolve(root, file), 'utf8')])));
 const instructionsTree = readDocumentTree(instructionsSource, files, markdownSources);
 const localizeLinks = text => text.replaceAll('](docs/documentation/', '](');
+function documentFooter(source) {
+  const tree = readMarkdownTree(source);
+  const tags = readMarkdownTags(source);
+  function item(file, role) {
+    const key = file.startsWith('docs/documentation/') ? file.slice('docs/documentation/'.length) : '';
+    const linked = file === 'AGENTS.md' ? instructionsSource : markdownSources.get(key);
+    const href = markdownSources.has(key) ? pageFor(key) : file === '없음 (루트)' ? '' : '../../' + file;
+    const label = file === 'AGENTS.md' ? file : linked?.match(/^# (.+)$/m)?.[1]?.trim() || file.split('/').at(-1);
+    const description = role || (linked && readMarkdownTree(linked)?.role);
+    return '<li>' + (href ? '<a href="' + escape(href) + '">' + escape(label) + '</a>' : escape(label)) + (description ? ' — ' + escape(description) : '') + '</li>';
+  }
+  const relations = tree ? '<section aria-label="문서 관계"><h2>문서 관계</h2>'
+    + (tree.parent ? '<h3>상위 문서</h3><ul>' + item(tree.parent) + '</ul>' : '')
+    + (tree.role ? '<p>문서 역할 — ' + escape(tree.role) + '</p>' : '')
+    + (tree.children.length ? '<h3>하위 문서</h3><ul>' + tree.children.map(child => item(child, tree.childRoles.get(child))).join('') + '</ul>' : '') + '</section>' : '';
+  return relations + (tags.length ? '<p>' + escape(tags.map(tag => '#' + tag).join(' ')) + '</p>' : '');
+}
 const instructionsPreview = {
   title: 'AGENTS.md',
   page: 'https://github.com/MDJ0126/SampleProjectForUnity/blob/main/AGENTS.md',
-  content: render(localizeLinks(instructionsTree.before), instructionsId)
+  content: render(localizeLinks(stripMarkdownTags(instructionsTree.before)), instructionsId)
     + renderDocumentTree(instructionsTree.nodes, pageFor)
-    + render(localizeLinks(instructionsTree.after), instructionsId + '-rules'),
+    + render(localizeLinks(instructionsTree.after), instructionsId + '-rules') + documentFooter(instructionsSource),
 };
 const chapters = [];
 for (const file of files) {
   const source = markdownSources.get(file);
   await checkLinks(source, file);
   const title = /^# (.+)$/m.exec(source)?.[1] || file;
-  const html = render(source, ids.get(file))
-    + (file === documentMapFile ? renderDocumentMap(instructionsTree.nodes, ids) : '');
+  const html = render(stripMarkdownTags(source), ids.get(file))
+    + (file === documentMapFile ? renderDocumentMap(instructionsTree.nodes, ids) : '') + documentFooter(source);
   chapters.push({ file, title, id: ids.get(file), sourceHash: createHash('sha256').update(source).digest('hex'), html });
 }
 if (!chapters.length) throw new Error('No Markdown documents found');
@@ -121,7 +139,7 @@ const groups = [
   ['프로젝트 구조', ['00', '30', '01', '09']],
   ['다이어그램', ['21', '07', '22', '20']],
   ['개발된 기능', ['08', '23', '24', '26', '27', '25', '28', '29']],
-  ['작성 요령', ['12', '13', '18', '03', '02', '17', '19', '14', '15', '16', '04', '05', '06', '10', '11']],
+  ['작성 요령', ['12', '13', '18', '03', '02', '17', '19', '14', '15', '16', '04', '05', '06', '10', '31', '11']],
 ];
 const categoryLabel = title => `${groups.findIndex(([name]) => name === title) + 1}. ${title}`;
 const grouped = new Set(groups.flatMap(([, prefixes]) => prefixes));
@@ -132,7 +150,7 @@ const labels = { '00': '프로젝트 소개', '01': '폴더와 시스템 구조'
 const writingSubgroups = [
   ['기본 작성', ['12', '13', '18', '03', '02', '17', '19']],
   ['기능별 작성', ['14', '15', '16']],
-  ['Unity와 문서 관리', ['04', '05', '06', '10', '11']],
+  ['Unity와 문서 관리', ['04', '05', '06', '10', '31', '11']],
 ];
 const subgroupFor = prefix => writingSubgroups.find(([, prefixes]) => prefixes.includes(prefix))?.[0];
 const diagramSubgroupFor = prefix => ({ '21': '전체 프로세스', '07': '인게임', '22': '인게임', '20': '아웃게임' })[prefix];

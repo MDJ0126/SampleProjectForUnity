@@ -116,6 +116,11 @@
 - SHA: 00b38af306db1dc3ea35aa5dd0d9aa4a9565dbcc
 - 내용: Markdown 관계도와 검색 태그, 문서 HTML과 탐색 검증
 - 검증: 빌드·페이지·링크 통과. 미확인: Unity 에디터 및 게임 실행
+## 2026-11-29 15:10:03 KST · 증분 갱신
+
+- SHA: 94d8bceeba2aaaf7f525500f4cab42813a2a3398
+- 내용: 캠프 가디언 문서 관리 지침 적용 및 상·하위 문서와 역할 표시 검증
+- 검증: 빌드·페이지·링크 통과. 미확인: Unity 에디터 및 게임 실행
 
 <!-- 문서 관계도
 상위 문서: docs/documentation/10-updating.md
