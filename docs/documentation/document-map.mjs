@@ -62,24 +62,6 @@ export function readDocumentTree(source, files, sources = new Map()) {
   return { before: normalized.slice(0, end), after: normalized.slice(treeEnd), nodes };
 }
 
-export function renderDocumentTree(nodes, pageFor) {
-  const children = new Map();
-  for (const node of nodes) {
-    if (!children.has(node.parent)) children.set(node.parent, []);
-    children.get(node.parent).push(node);
-  }
-  function list(parent) {
-    const items = children.get(parent);
-    if (!items) return '';
-    return '<ul>' + items.map(node => {
-      const label = escape(node.label) + '.md';
-      const title = node.file === instructionsFile ? '<strong>' + label + '</strong>' : '<a href="' + escape(pageFor(node.file)) + '">' + label + '</a>';
-      return '<li>' + title + ' <small>— ' + escape(node.description) + '</small>' + list(node.file) + '</li>';
-    }).join('') + '</ul>';
-  }
-  return '<section class="doc-map-text-tree" aria-label="Document Tree"><h2>Document Tree</h2>' + list() + '</section>';
-}
-
 export function renderDocumentMap(nodes, ids) {
   const rows = [];
   for (const node of nodes) (rows[node.depth] ??= []).push(node);

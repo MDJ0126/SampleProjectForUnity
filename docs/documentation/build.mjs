@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { collectScripts } from './maintenance/script-index.mjs';
 import { highlightCSharp } from './maintenance/csharp-highlight.mjs';
-import { documentMapFile, readDocumentTree, renderDocumentTree, renderDocumentMap, documentMapDialog, documentMapStyles, instructionsFile, instructionsId } from './document-map.mjs';
+import { documentMapFile, readDocumentTree, renderDocumentMap, documentMapDialog, documentMapStyles, instructionsFile, instructionsId } from './document-map.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const builtAt = new Date();
@@ -119,7 +119,6 @@ const instructionsPreview = {
   title: 'AGENTS.md',
   page: 'https://github.com/MDJ0126/SampleProjectForUnity/blob/main/AGENTS.md',
   content: render(localizeLinks(stripMarkdownTags(instructionsTree.before)), instructionsId)
-    + renderDocumentTree(instructionsTree.nodes, pageFor)
     + render(localizeLinks(instructionsTree.after), instructionsId + '-rules') + documentFooter(instructionsSource),
 };
 const chapters = [];

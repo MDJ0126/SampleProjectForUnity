@@ -3,6 +3,7 @@ import { Script, createContext } from 'node:vm';
 import assert from 'node:assert/strict';
 
 const html = await readFile(process.argv[2] || new URL('../index.html', import.meta.url), 'utf8');
+assert.ok(!html.includes('doc-map-text-tree'), 'AGENTS.md preview must not repeat the full document tree');
 const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
 const handlers = {};
 const article = { id: 'chapter-0', innerHTML: '', getBoundingClientRect() { return { top: 300 }; } };
