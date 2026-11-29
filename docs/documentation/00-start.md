@@ -29,25 +29,25 @@ GitHub: [MDJ0126/SampleProjectForUnity](https://github.com/MDJ0126/SampleProject
 - **자동 열기:** Sample Project → 시작 시 문서 자동 열기. 체크로 켜고 끕니다. 기본값은 켜짐입니다.
 - **설정 저장:** 이 컴퓨터의 프로젝트별로 저장됩니다.
 
-<!-- 문서 관계도
-상위 문서: AGENTS.md
-문서 역할: Documentation entry point
-하위 문서 1: docs/documentation/01-project.md
-문서 역할 1: Folders and shared systems
-하위 문서 2: docs/documentation/06-workflow.md
-문서 역할 2: Planning and verification sequence
-하위 문서 3: docs/documentation/21-process-diagrams.md
-문서 역할 3: High-level flow · planned
-하위 문서 4: docs/documentation/08-features.md
-문서 역할 4: Implemented features and source references
-하위 문서 5: docs/documentation/02-naming.md
-문서 역할 5: Naming and code conventions
-하위 문서 6: docs/documentation/10-updating.md
-문서 역할 6: Source, verification, and publishing
-하위 문서 7: docs/documentation/30-document-map.md
-문서 역할 7: 주제별 가이드를 관계도에서 찾아 원문을 엽니다.
-하위 문서 8: README.md
-문서 역할 8: 프로젝트 소개와 문서 진입점을 확인합니다.
--->
+## 문서 관계
+
+- 상위 문서: [AGENTS.md](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/AGENTS.md)
+- 문서 역할: Documentation entry point
+- 하위 문서 1: [폴더와 시스템 구조](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/01-project.md)
+- 문서 역할 1: Folders and shared systems
+- 하위 문서 2: [작업과 검증 절차](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/06-workflow.md)
+- 문서 역할 2: Planning and verification sequence
+- 하위 문서 3: [전체 프로세스 다이어그램 · 예정](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/21-process-diagrams.md)
+- 문서 역할 3: High-level flow · planned
+- 하위 문서 4: [구현 기능과 소스](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/08-features.md)
+- 문서 역할 4: Implemented features and source references
+- 하위 문서 5: [네이밍 컨벤션](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/02-naming.md)
+- 문서 역할 5: Naming and code conventions
+- 하위 문서 6: [다큐먼트 갱신](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/10-updating.md)
+- 문서 역할 6: Source, verification, and publishing
+- 하위 문서 7: [AGENTS.md 관계도](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/30-document-map.md)
+- 문서 역할 7: 주제별 가이드를 관계도에서 찾아 원문을 엽니다.
+- 하위 문서 8: [Unity 샘플 프로젝트](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/README.md)
+- 문서 역할 8: 프로젝트 소개와 문서 진입점을 확인합니다.
 
 #프로젝트-소개 #설치 #다큐먼트 #유니티-설정 #다큐먼트-안내

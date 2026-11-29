@@ -34,9 +34,9 @@ URP 17 / Unity 6용 Render Graph 경로와 Compatibility Mode 경로를 구현�
 
 실제 프로젝트 캐릭터의 스키닝·장비 구성과 모바일 기기·XR 출력은 **미확인**이다. 검증 코드와 출력은 Git에서 제외된 `Temp/OutlineValidation`에 보관한다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/25-developed-tools.md
-문서 역할: 스텐실 외곽선 셰이더의 적용과 설정을 확인합니다.
--->
+## 문서 관계
+
+- 상위 문서: [유틸리티 · 에디터](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/25-developed-tools.md)
+- 문서 역할: 스텐실 외곽선 셰이더의 적용과 설정을 확인합니다.
 
 #StencilOutline #스텐실 #외곽선 #셰이더 #렌더링 #스텐실-외곽선 #렌더링-계약 #적용-범위와-제한 #검증-결과

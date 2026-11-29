@@ -126,10 +126,15 @@
 - SHA: 06c2cb54165ec752f2a007964df3aed0d2160768
 - 내용: 진입 지침 경량화, 기존 규칙 보존 및 전체 Markdown 관계 검증
 - 검증: 빌드·페이지·링크 통과. 미확인: Unity 에디터 및 게임 실행
+## 2026-11-29 15:35:10 KST · 증분 갱신
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/10-updating.md
-문서 역할: Verification baseline and revision history
--->
+- SHA: 1f862efdf2ce70de8a824460fda0ad59c5b49393
+- 내용: GitHub Preview에서도 상·하위 문서 링크와 역할 표시
+- 검증: 빌드·페이지·링크 통과. 미확인: Unity 게임 실행
+
+## 문서 관계
+
+- 상위 문서: [다큐먼트 갱신](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/10-updating.md)
+- 문서 역할: Verification baseline and revision history
 
 #갱신-이력 #리비전 #SHA #검증-기준 #갱신-리비전과-이력 #2026-10-03-21-57-24-KST-전체-갱신 #2026-10-03-22-07-34-KST-증분-갱신 #2026-10-03-22-13-34-KST-증분-갱신 #2026-10-05-02-39-18-KST-증분-갱신 #2026-10-05-02-40-55-KST-증분-갱신

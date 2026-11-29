@@ -48,11 +48,11 @@ node docs/documentation/maintenance/refresh.mjs status
 - Put one item and its version on each environment or version row. Preserve detailed third-party asset lists, versions, and license distinctions in the environment and licensing chapters. Keep Mermaid role descriptions, edge labels, and feature divisions when summarizing diagrams.
 - For a request limited to refreshing documentation, avoid unsolicited game-code changes and do not create an automatic commit. Report the results and unverified items.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/00-start.md
-문서 역할: Source, verification, and publishing
-하위 문서 1: docs/documentation/11-update-history.md
-문서 역할 1: Verification baseline and revision history
--->
+## 문서 관계
+
+- 상위 문서: [프로젝트 소개](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/00-start.md)
+- 문서 역할: Source, verification, and publishing
+- 하위 문서 1: [갱신 리비전과 이력](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/11-update-history.md)
+- 문서 역할 1: Verification baseline and revision history
 
 #문서-갱신 #변경-감지 #태그-갱신 #HTML-빌드 #스냅샷 #다큐먼트-갱신 #GitHub-Pages-배포 #문서-관계와-검색-태그 #프로젝트-문서-작성-기준

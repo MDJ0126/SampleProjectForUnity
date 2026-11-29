@@ -35,15 +35,15 @@ public bool CanJump()
 - Keep ordinary-length calls on one line. Write an XML `summary` in three lines. Use Korean declarative comments in the “~한다.” style to describe the contract and reasoning.
 - Write `if` and `else` as multiline blocks. Always use braces, including for a one-line body. Write `switch` across multiple lines and use braces for every `case` and `default` body. Put braces on their own lines, and write the label, body, and `break` or `return` on separate lines.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/00-start.md
-문서 역할: Naming and code conventions
-하위 문서 1: docs/documentation/12-class.md
-문서 역할 1: Responsibilities and state
-하위 문서 2: docs/documentation/03-functions.md
-문서 역할 2: Inputs, failure, and state changes
-하위 문서 3: NamingConvention.md
-문서 역할 3: C#과 Unity의 이름 규칙을 확인합니다.
--->
+## 문서 관계
+
+- 상위 문서: [프로젝트 소개](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/00-start.md)
+- 문서 역할: Naming and code conventions
+- 하위 문서 1: [Class 작성](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/12-class.md)
+- 문서 역할 1: Responsibilities and state
+- 하위 문서 2: [Function 작성](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/03-functions.md)
+- 문서 역할 2: Inputs, failure, and state changes
+- 하위 문서 3: [프로젝트 네이밍 컨벤션](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/NamingConvention.md)
+- 문서 역할 3: C#과 Unity의 이름 규칙을 확인합니다.
 
 #네이밍-컨벤션 #CSharp #명명-규칙 #코드-스타일 #bool-이름-예시 #Unity-생명주기 #XML-summary

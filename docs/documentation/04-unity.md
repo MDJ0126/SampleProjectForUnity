@@ -13,9 +13,9 @@
 
 수정한 기능은 Play Mode에서 실행·재활성화하고 콘솔 오류를 확인합니다. 이 페이지는 작성 규칙이며 실행 검증 결과가 아닙니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/06-workflow.md
-문서 역할: Editor and asset workflow
--->
+## 문서 관계
+
+- 상위 문서: [작업과 검증 절차](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/06-workflow.md)
+- 문서 역할: Editor and asset workflow
 
 #Unity #Unity-Editor #씬 #에셋-워크플로우 #Unity-작업-기본-규칙

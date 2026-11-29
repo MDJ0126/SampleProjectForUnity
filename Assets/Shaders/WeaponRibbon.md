@@ -10,9 +10,9 @@
 
 검기는 시각 효과만 표시하며 데미지 판정 범위를 변경하지 않는다. 생성된 메시와 GameObject는 무기와 함께 정리한다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/27-developed-combat.md
-문서 역할: 무기 궤적 리본의 재질과 셰이더 설정을 확인합니다.
--->
+## 문서 관계
+
+- 상위 문서: [공통 전투와 Unity Behavior AI](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/27-developed-combat.md)
+- 문서 역할: 무기 궤적 리본의 재질과 셰이더 설정을 확인합니다.
 
 #WeaponRibbon #무기-궤적 #리본 #셰이더 #렌더링 #무기-검기

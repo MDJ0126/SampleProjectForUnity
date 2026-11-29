@@ -18,9 +18,9 @@ public class ExampleBuff : Buff
 
 부모는 누적 time이 duration에 도달하면 종료를 한 번 알립니다. BuffManager는 역순으로 갱신하여 종료 콜백의 목록 제거를 허용합니다. HealBuff는 남은 시간만 초당10을 회복합니다. 실제 소스 실행으로 작은/큰 deltaTime과 종료 중 제거를 검증했습니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/27-developed-combat.md
-문서 역할: Status effect authoring
--->
+## 문서 관계
+
+- 상위 문서: [공통 전투와 Unity Behavior AI](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/27-developed-combat.md)
+- 문서 역할: Status effect authoring
 
 #버프 #상태이상 #효과 #지속시간 #Buff-만들기

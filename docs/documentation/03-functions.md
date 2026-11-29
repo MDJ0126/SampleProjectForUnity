@@ -29,13 +29,13 @@ public bool TryGetSkill(int index, out Skill skill)
 
 현재 GetSkill은 음수 검사가 없습니다. SetHp는 대입 없이 이벤트만 발행합니다. 함수명만으로 동작을 판단하지 않습니다. 호출은 가능하면 한 줄로 씁니다. 자세한 형식은 [주석·줄바꿈](17-comments-format.md)을 따릅니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/02-naming.md
-문서 역할: Inputs, failure, and state changes
-하위 문서 1: docs/documentation/17-comments-format.md
-문서 역할 1: Comments and control-flow formatting
-하위 문서 2: docs/documentation/19-events.md
-문서 역할 2: Subscription and cleanup
--->
+## 문서 관계
+
+- 상위 문서: [네이밍 컨벤션](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/02-naming.md)
+- 문서 역할: Inputs, failure, and state changes
+- 하위 문서 1: [주석·줄바꿈 규칙](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/17-comments-format.md)
+- 문서 역할 1: Comments and control-flow formatting
+- 하위 문서 2: [이벤트 작성](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/19-events.md)
+- 문서 역할 2: Subscription and cleanup
 
 #함수 #메서드 #입력값 #실패-처리 #상태-변경 #Function-작성 #짧은-예제

@@ -26,9 +26,9 @@ public class ExampleSkill : Skill
 
 쿨다운·비용·대상 선택은 기본 구현에 없습니다. 뼈대의 컴파일·실행은 미확인입니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/27-developed-combat.md
-문서 역할: Skill contracts and flow
--->
+## 문서 관계
+
+- 상위 문서: [공통 전투와 Unity Behavior AI](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/27-developed-combat.md)
+- 문서 역할: Skill contracts and flow
 
 #스킬 #기술 #발동 #스킬-흐름 #Skill-만들기

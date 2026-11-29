@@ -13,15 +13,15 @@
 
 README의 개발된 기능 목록을 옮긴 문서입니다. 실제 실행은 미확인입니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/08-features.md
-문서 역할: Development tools and shared modules
-하위 문서 1: docs/documentation/28-agent-models.md
-문서 역할 1: Model requests and game-specific interpretation
-하위 문서 2: docs/documentation/29-wave-encoding.md
-문서 역할 2: Shared audio-input encoding
-하위 문서 3: Assets/Shaders/StencilOutline.md
-문서 역할 3: 스텐실 외곽선 셰이더의 적용과 설정을 확인합니다.
--->
+## 문서 관계
+
+- 상위 문서: [구현 기능과 소스](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/08-features.md)
+- 문서 역할: Development tools and shared modules
+- 하위 문서 1: [AI 모델 통신과 호출 제한](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/28-agent-models.md)
+- 문서 역할 1: Model requests and game-specific interpretation
+- 하위 문서 2: [로컬 음성 입력용 WAV 변환](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/29-wave-encoding.md)
+- 문서 역할 2: Shared audio-input encoding
+- 하위 문서 3: [스텐실 외곽선](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/Assets/Shaders/StencilOutline.md)
+- 문서 역할 3: 스텐실 외곽선 셰이더의 적용과 설정을 확인합니다.
 
 #유틸리티 #에디터-툴 #공용-모듈 #유틸리티-에디터

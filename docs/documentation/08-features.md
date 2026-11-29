@@ -25,15 +25,15 @@
 
 전투와 Behavior·장비 예제는 [공통 전투](27-developed-combat.md), 실제 검사 근거는 docs/verification/combat에서 확인합니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/00-start.md
-문서 역할: Implemented features and source references
-하위 문서 1: docs/documentation/26-developed-scene-ui.md
-문서 역할 1: Initialization and screen transitions
-하위 문서 2: docs/documentation/27-developed-combat.md
-문서 역할 2: Weapons, equipment, and AI
-하위 문서 3: docs/documentation/25-developed-tools.md
-문서 역할 3: Development tools and shared modules
--->
+## 문서 관계
+
+- 상위 문서: [프로젝트 소개](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/00-start.md)
+- 문서 역할: Implemented features and source references
+- 하위 문서 1: [씬 전환과 UI 관리](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/26-developed-scene-ui.md)
+- 문서 역할 1: Initialization and screen transitions
+- 하위 문서 2: [공통 전투와 Unity Behavior AI](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/27-developed-combat.md)
+- 문서 역할 2: Weapons, equipment, and AI
+- 하위 문서 3: [유틸리티 · 에디터](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/25-developed-tools.md)
+- 문서 역할 3: Development tools and shared modules
 
 #구현-기능 #기능-목록 #소스-참조 #구현-기능과-소스 #현재-주의점

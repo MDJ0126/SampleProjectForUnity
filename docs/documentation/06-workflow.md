@@ -18,13 +18,13 @@ Follow user instructions and preserve existing changes.
 
 - Verify claims using source, configuration, and execution. Mark unverified items as `미확인`. Remove temporary generation, configuration, and verification scripts and tools when finished, including their Unity `.meta` files and empty temporary folders. Preserve existing files and results that must be kept.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/00-start.md
-문서 역할: Planning and verification sequence
-하위 문서 1: docs/documentation/04-unity.md
-문서 역할 1: Editor and asset workflow
-하위 문서 2: docs/documentation/05-examples.md
-문서 역할 2: Examples and writing templates
--->
+## 문서 관계
+
+- 상위 문서: [프로젝트 소개](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/00-start.md)
+- 문서 역할: Planning and verification sequence
+- 하위 문서 1: [Unity 작업 기본 규칙](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/04-unity.md)
+- 문서 역할 1: Editor and asset workflow
+- 하위 문서 2: [예제 찾아보기](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/05-examples.md)
+- 문서 역할 2: Examples and writing templates
 
 #작업-계획 #QA #검증 #작업-순서 #작업과-검증-절차 #커밋-메시지 #검증-근거

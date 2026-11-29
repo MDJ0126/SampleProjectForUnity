@@ -6,9 +6,9 @@
 
 전체 다큐먼트은 [index.html](docs/documentation/index.html)을 브라우저에서 열어 볼 수 있습니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/02-naming.md
-문서 역할: C#과 Unity의 이름 규칙을 확인합니다.
--->
+## 문서 관계
+
+- 상위 문서: [네이밍 컨벤션](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/02-naming.md)
+- 문서 역할: C#과 Unity의 이름 규칙을 확인합니다.
 
 #NamingConvention #네이밍-컨벤션 #코드-스타일 #CSharp #Unity #프로젝트-네이밍-컨벤션

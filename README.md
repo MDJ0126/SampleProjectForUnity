@@ -130,9 +130,9 @@ flowchart TB
 
 게임별 행동 해석과 분리한 호환 모델 통신·설정별 동시 호출 제한을 제공합니다. [로컬·원격 연결과 정리 계약](docs/documentation/28-agent-models.md)을 확인하세요.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/00-start.md
-문서 역할: 프로젝트 소개와 문서 진입점을 확인합니다.
--->
+## 문서 관계
+
+- 상위 문서: [프로젝트 소개](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/00-start.md)
+- 문서 역할: 프로젝트 소개와 문서 진입점을 확인합니다.
 
 #SampleProjectForUnity #Unity-샘플 #프로젝트-소개 #프레임워크 #실행-방법 #Unity-샘플-프로젝트 #1-프로젝트-문서 #2-이-프로젝트에서는-무엇을-확인할-수-있나요 #3-캐릭터-및-컨트롤러-상속-관계 #캐릭터-및-컨트롤러-다이어그램

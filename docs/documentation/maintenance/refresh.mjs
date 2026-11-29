@@ -1,5 +1,5 @@
 import {readMarkdownTags,stripMarkdownTags,withMarkdownTags} from '../../../tools/markdown-tags.mjs';
-import {stripMarkdownTree} from '../../../tools/markdown-tree.mjs';
+import {readMarkdownTreeBlock,stripMarkdownTree} from '../../../tools/markdown-tree.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
@@ -93,7 +93,7 @@ if (command === 'status') {
   await writeFile(detailsPath, details + JSON.stringify(review) + '\n', 'utf8');
   const withoutTags = stripMarkdownTags(history);
   const historyBody = stripMarkdownTree(withoutTags);
-  const metadata = withoutTags.match(/^<!-- 문서 관계도\r?\n[\s\S]*?^-->/m)?.[0];
+  const metadata = readMarkdownTreeBlock(withoutTags)?.trim();
   const updatedHistory = historyBody.trimEnd() + entry + (metadata ? '\n' + metadata : '');
   await writeFile(historyPath, withMarkdownTags(updatedHistory, readMarkdownTags(history)), 'utf8');
   await writeFile(statePath, JSON.stringify({ scopeVersion, revision: head, updatedAt, timeZone: 'Asia/Seoul', mode, note, unverified, uncommittedFiles, outsideScopeChanges, files }, null, 2) + '\n', 'utf8');

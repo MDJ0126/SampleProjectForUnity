@@ -53,17 +53,17 @@ flowchart LR
 
 검사 인자가 없으면 자동 검사는 실행하지 않습니다. 결과 JSON·실제 화면은 지정 폴더에 저장합니다. 기능별 실행 근거는 `docs/verification/combat`에 보존합니다. 검은 기존 Unsheathe/SheatheBack01_R 애니메이션 길이에 맞춰 손을 뻗는 45% 지점에서 소켓을 교체하며 완료 전 이동·공격을 차단합니다. 총은 즉시 소켓을 전환합니다. 총은 히트스캔이며 발사체·네트워크·세이브 저장·코스튬 교체는 이 예제 범위에 포함하지 않습니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/08-features.md
-문서 역할: Weapons, equipment, and AI
-하위 문서 1: docs/documentation/23-developed-character.md
-문서 역할 1: Character possession and input
-하위 문서 2: docs/documentation/14-buff.md
-문서 역할 2: Status effect authoring
-하위 문서 3: docs/documentation/15-skill.md
-문서 역할 3: Skill contracts and flow
-하위 문서 4: Assets/Shaders/WeaponRibbon.md
-문서 역할 4: 무기 궤적 리본의 재질과 셰이더 설정을 확인합니다.
--->
+## 문서 관계
+
+- 상위 문서: [구현 기능과 소스](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/08-features.md)
+- 문서 역할: Weapons, equipment, and AI
+- 하위 문서 1: [캐릭터 · 플레이어 제어](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/23-developed-character.md)
+- 문서 역할 1: Character possession and input
+- 하위 문서 2: [Buff 만들기](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/14-buff.md)
+- 문서 역할 2: Status effect authoring
+- 하위 문서 3: [Skill 만들기](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/15-skill.md)
+- 문서 역할 3: Skill contracts and flow
+- 하위 문서 4: [무기 검기](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/Assets/Shaders/WeaponRibbon.md)
+- 문서 역할 4: 무기 궤적 리본의 재질과 셰이더 설정을 확인합니다.
 
 #공통-전투 #무기 #장비 #AI #전투-시스템 #공통-전투와-Unity-Behavior-AI #실행과-설정 #재사용-구조 #어셈블리와-검증

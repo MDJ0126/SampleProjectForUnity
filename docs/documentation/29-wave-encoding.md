@@ -37,9 +37,9 @@ private byte[] CreateSpeechRequest(AudioClip recording, int validSamples)
 
 2026-11-11: Fantasya의 같은 소스를 Unity 6000.0.83f1에서 컴파일하고, 합성 한국어 4.11초 AudioClip → 공용 WAV 인코더 → 실제 로컬 Whisper → 별도 검토 입력의 흐름을 실행했습니다. 물리 마이크 녹음과 SampleProjectForUnity 전체 게임 씬은 미확인입니다. 모체에는 게임별 성격·기억·행동·UI·Whisper 실행기를 포함하지 않았습니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/25-developed-tools.md
-문서 역할: Shared audio-input encoding
--->
+## 문서 관계
+
+- 상위 문서: [유틸리티 · 에디터](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/25-developed-tools.md)
+- 문서 역할: Shared audio-input encoding
 
 #WAV #오디오-인코딩 #파형 #샘플링 #로컬-음성-입력용-WAV-변환 #호출-흐름 #사용-예 #검증과-변경-기록

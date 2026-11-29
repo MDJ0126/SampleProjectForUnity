@@ -9,11 +9,11 @@
 
 README의 개발된 기능 목록을 옮긴 문서입니다. 실제 실행은 미확인입니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/23-developed-character.md
-문서 역할: On-screen information and state
-하위 문서 1: docs/documentation/16-hud.md
-문서 역할 1: UI presentation guidance
--->
+## 문서 관계
+
+- 상위 문서: [캐릭터 · 플레이어 제어](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/23-developed-character.md)
+- 문서 역할: On-screen information and state
+- 하위 문서 1: [HUD 만들기](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/16-hud.md)
+- 문서 역할 1: UI presentation guidance
 
 #HUD #HUD-구현 #PawnInfoAnchor #화면-상태

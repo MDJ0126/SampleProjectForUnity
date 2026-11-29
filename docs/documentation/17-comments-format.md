@@ -58,9 +58,9 @@ switch (index)
 
 형식 예제이며 컴파일·실행은 미확인입니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/03-functions.md
-문서 역할: Comments and control-flow formatting
--->
+## 문서 관계
+
+- 상위 문서: [Function 작성](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/03-functions.md)
+- 문서 역할: Comments and control-flow formatting
 
 #주석 #XML-summary #줄바꿈 #코드-서식 #주석-줄바꿈-규칙 #조건문-예제 #switch문-예제

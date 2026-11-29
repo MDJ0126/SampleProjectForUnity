@@ -61,9 +61,9 @@ private IEnumerator RequestDecision(AgentModelSettings settings)
 
 자체 asmdef를 사용하는 호출자는 References에 Game.AgentModels를 추가합니다. 기본 Assembly-CSharp에서는 자동 참조합니다.
 
-<!-- 문서 관계도
-상위 문서: docs/documentation/25-developed-tools.md
-문서 역할: Model requests and game-specific interpretation
--->
+## 문서 관계
+
+- 상위 문서: [유틸리티 · 에디터](https://github.com/MDJ0126/SampleProjectForUnity/blob/main/docs/documentation/25-developed-tools.md)
+- 문서 역할: Model requests and game-specific interpretation
 
 #에이전트-모델 #모델-요청 #게임-해석 #AI #AI-모델-통신과-호출-제한 #호출과-정리-흐름 #사용-예 #검증과-변경-기록
