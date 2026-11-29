@@ -1,19 +1,15 @@
 {
   "scopeVersion": 1,
-  "revision": "d596296fd3970e68dc9297fe626f108fb9cfbda7",
-  "updatedAt": "2026-11-29T06:57:40.569Z",
+  "revision": "385b37771646e1e0c3f40b2eb85c840a57f40246",
+  "updatedAt": "2026-11-29T07:07:11.465Z",
   "timeZone": "Asia/Seoul",
   "mode": "incremental",
-  "note": "Unity Pages AGENTS.md 미리보기에서 중복 전체 문서 트리 제거",
+  "note": "문서 관계도 모달이 열릴 때 배경 스크롤 잠금",
   "unverified": "Unity 게임 실행",
   "uncommittedFiles": [
-    "docs/documentation/build.mjs",
-    "docs/documentation/document-map.mjs",
-    "docs/documentation/maintenance/verify-navigation.mjs"
+    "docs/documentation/document-map.mjs"
   ],
-  "outsideScopeChanges": [
-    "tools/markdown-tree.mjs"
-  ],
+  "outsideScopeChanges": [],
   "files": {
     ".gitignore": "38007db2b0d67cb1a52987f3d4274944be801da01176e57c35e1680110083757",
     "AGENTS.md": "0695d656a0bc8c5c8eee627072fb7c17de2fff35329cd8e2105d1115ed9617df",
@@ -439,7 +435,7 @@
     "docs/documentation/30-document-map.md": "68978347c954df1e8c5c2697ec0134ac9e4176dff7302728fe5b3feb51d02608",
     "docs/documentation/31-markdown-document-management.md": "d33e5c2bb5302c75a57db99fe36af0121defaa071f53c8ac3aaf84a15fc43e0e",
     "docs/documentation/build.mjs": "d5b87464446eb4ace2d05e130d000a02f122725651e22ee8c793654de5a8a99a",
-    "docs/documentation/document-map.mjs": "855089ad7e5c08b63ba17c46a995643dc7eac286b8bd8064cc59a477e9fbd7e9",
+    "docs/documentation/document-map.mjs": "69ac19c352ddaad1b6641f3559709f43fa40590ec10291d855fe34603d945284",
     "docs/documentation/maintenance/csharp-highlight.mjs": "ff665a103be068f5d2ca3d26b1597add49d7c3fdac5e800b3a4534d5bdf4d3ec",
     "docs/documentation/maintenance/package-pages.mjs": "672696952562d1e43f1c239034b57402779a2e3464630b68a0d96793d98744fb",
     "docs/documentation/maintenance/refresh.mjs": "1f7ed652d07b37547fa8bbfc076152d7bfdead42c748b4b7ed220dd12684ed73",

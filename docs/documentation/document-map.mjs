@@ -109,10 +109,11 @@ article:has(.doc-map){padding-inline:clamp(14px,1.8vw,24px)}
 .doc-map-node:hover,.doc-map-node:focus-visible{outline:2px solid #ffc46e;outline-offset:2px}
 #doc-map-preview{width:min(820px,calc(100% - 28px));max-height:84vh;padding:0;border:1px solid #596c8a;border-radius:12px;color:var(--ink);background:white;overflow:hidden}
 #doc-map-preview[open]{display:flex;flex-direction:column}
+html:has(#doc-map-preview[open]){overflow:hidden;overscroll-behavior:none}
 #doc-map-preview::backdrop{background:#0a1021bb}
 #doc-map-preview header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 18px;background:#eaf0f8;border-bottom:1px solid #cad7e7}
 #doc-map-title{margin-right:auto}
 #doc-map-preview button{padding:5px 10px;background:white;color:var(--ink);border:1px solid #a8b8ce;border-radius:6px;cursor:pointer}
-.doc-map-preview-content{padding:14px clamp(14px,4vw,28px) 24px;overflow:auto}
+.doc-map-preview-content{padding:14px clamp(14px,4vw,28px) 24px;overflow:auto;overscroll-behavior:contain}
 .doc-map-preview-content>h1:first-child{margin-top:.25em}
 `;
