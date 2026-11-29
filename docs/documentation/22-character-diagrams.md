@@ -88,3 +88,10 @@ flowchart TB
 현재 HUD 앵커는 PawnInfoAnchor와 balloonAnchor입니다. 이름·체력 데이터는 별도 SetPawn 연결이 필요합니다. 실제 실행은 미확인입니다.
 
 [인게임 전체 연결](07-diagrams.md)을 참고합니다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/07-diagrams.md
+문서 역할: Character and controller hierarchy
+-->
+
+#캐릭터-다이어그램 #계층 #클래스-관계 #컨트롤러 #캐릭터-내부-구성

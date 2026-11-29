@@ -54,3 +54,14 @@ flowchart LR
 현재 HUD 앵커는 PawnInfoAnchor와 balloonAnchor입니다. 이름·체력 데이터는 별도 SetPawn 연결이 필요합니다. 실제 실행은 미확인입니다.
 
 캐릭터 상세 구성은 [캐릭터 다이어그램](22-character-diagrams.md)을 참고합니다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/21-process-diagrams.md
+문서 역할: Runtime system relationships
+하위 문서 1: docs/documentation/22-character-diagrams.md
+문서 역할 1: Character and controller hierarchy
+하위 문서 2: docs/documentation/20-outgame-diagrams.md
+문서 역할 2: Outgame flow · planned
+-->
+
+#인게임 #런타임 #시스템-관계도 #게임-흐름 #인게임-다이어그램 #인게임-전체-연결

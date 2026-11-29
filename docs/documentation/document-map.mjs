@@ -1,3 +1,4 @@
+import {readMarkdownTree} from '../../tools/markdown-tree.mjs';
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
@@ -6,7 +7,32 @@ export const instructionsFile = '../../AGENTS.md';
 export const instructionsId = 'agents-preview';
 const marker = '\n## Document Tree\n';
 
-export function readDocumentTree(source, files) {
+function readNumberedTree(source, files, sources) {
+  const seen = new Set();
+  const nodes = [];
+  function visit(target, raw, parent, depth, role) {
+    if (seen.has(target)) throw new Error('문서 관계 중복: ' + target);
+    seen.add(target);
+    const relation = readMarkdownTree(raw);
+    if (!relation || (parent && relation.parent !== parent.target)) throw new Error('상위 문서 연결 불일치: ' + target);
+    const file = parent ? target.slice('docs/documentation/'.length) : instructionsFile;
+    const label = parent ? raw.match(/^#{1,6} +([^\r\n]+)/m)?.[1] || file : 'AGENTS';
+    const node = {target, file, label, description: role || relation.role, depth, parent: parent?.file};
+    nodes.push(node);
+    for (const child of relation.children) {
+      if (!child.startsWith('docs/documentation/')) continue;
+      const childFile = child.slice('docs/documentation/'.length);
+      if (files.includes(childFile) && childFile !== documentMapFile) visit(child, sources.get(childFile), node, depth + 1, relation.childRoles.get(child));
+    }
+  }
+  visit('AGENTS.md', source, null, 0);
+  const missing = files.filter(file => file !== documentMapFile && !seen.has('docs/documentation/' + file));
+  if (missing.length) throw new Error('관계도에 연결되지 않은 문서: ' + missing.join(', '));
+  return {before: source, after: '', nodes};
+}
+
+export function readDocumentTree(source, files, sources = new Map()) {
+  if (readMarkdownTree(source)) return readNumberedTree(source, files, sources);
   const normalized = source.replaceAll('\r\n', '\n');
   const end = normalized.indexOf(marker);
   if (end < 0) throw new Error('AGENTS.md requires a Document Tree section.');

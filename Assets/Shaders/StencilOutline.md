@@ -33,3 +33,10 @@ URP 17 / Unity 6용 Render Graph 경로와 Compatibility Mode 경로를 구현�
 2026-10-04, Unity 6000.0.83f1 / URP 17.0.4 / Windows D3D11의 분리된 검증 프로젝트에서 C#와 셰이더 3개 패스를 컴파일했다. Forward·Deferred 각각의 Render Graph·Compatibility Mode에서 구 메시의 외곽선 켜기, 끄기, 다시 켜기, 컴포넌트 비활성화, 불투명 벽 뒤 가림을 GPU 픽셀로 검사하여 통과했다. 활성 상태는 빨간 외곽선 774픽셀, 비활성 및 완전 가림 상태는 0픽셀이었다.
 
 실제 프로젝트 캐릭터의 스키닝·장비 구성과 모바일 기기·XR 출력은 **미확인**이다. 검증 코드와 출력은 Git에서 제외된 `Temp/OutlineValidation`에 보관한다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/25-developed-tools.md
+문서 역할: 스텐실 외곽선 셰이더의 적용과 설정을 확인합니다.
+-->
+
+#StencilOutline #스텐실 #외곽선 #셰이더 #렌더링 #스텐실-외곽선 #렌더링-계약 #적용-범위와-제한 #검증-결과

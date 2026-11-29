@@ -12,3 +12,10 @@
 | 풀 객체 재사용 | 이전 상태와 구독을 정리한다. 이 프로젝트의 ObjectPool.Get은 자동 활성화하지 않는다. |
 
 수정한 기능은 Play Mode에서 실행·재활성화하고 콘솔 오류를 확인합니다. 이 페이지는 작성 규칙이며 실행 검증 결과가 아닙니다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/06-workflow.md
+문서 역할: Editor and asset workflow
+-->
+
+#Unity #Unity-Editor #씬 #에셋-워크플로우 #Unity-작업-기본-규칙

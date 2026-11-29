@@ -47,3 +47,10 @@ bool hasHeal = (effects & eEffectFlags.Heal) != eEffectFlags.None;
 ```
 
 작성 예시이며 프로젝트에 선언된 타입은 아니다. 실행은 미확인이다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/12-class.md
+문서 역할: States and serialized values
+-->
+
+#Enum #열거형 #역직렬화 #상태 #Enum-작성 #선언-사용-예제 #Flags-조합-예제

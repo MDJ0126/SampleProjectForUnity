@@ -17,3 +17,10 @@ hud.Show();
 - Get은 활성화하지 않음. 현재 HUDManager 부착 함수는 SetPawn 호출 없음.
 - 재사용 전에 이전 이벤트 해제. 데이터 변경의 이벤트 발행도 확인.
 - 거리 숨김은 스케일 0. 벽 가림 판정과는 별개.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/24-developed-hud.md
+문서 역할: UI presentation guidance
+-->
+
+#HUD #UI #인게임-표시 #화면-정보 #HUD-만들기

@@ -15,3 +15,12 @@
 | AddressablesResources/Prefabs | 자체 캐릭터·HUD·UI 프리팹 |
 | AddressablesResources/Datas | 능력치 테이블·씬/UI 카탈로그·장비 선택·Behavior 그래프 |
 | ArtResources | 외부 에셋 |
+
+<!-- 문서 관계도
+상위 문서: AGENTS.md
+문서 역할: Folders and shared systems
+하위 문서 1: docs/documentation/09-environment.md
+문서 역할 1: Unity version and third-party assets
+-->
+
+#프로젝트-구조 #폴더 #프레임워크 #공용-시스템 #폴더와-시스템-구조

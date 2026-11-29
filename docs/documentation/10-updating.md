@@ -34,3 +34,25 @@ node docs/documentation/maintenance/refresh.mjs status
 - main에 문서·자체 소스·설정 변경을 push하면 빌드·검증·배포한다. Actions에서 수동 실행도 가능하다.
 - 검색 코드는 마지막 배포 시점의 소스다. 프로젝트 파일 링크는 GitHub에서 연다.
 - 최초 배포 완료 전 사이트 접속은 미확인이다.
+
+## 문서 관계와 검색 태그
+
+각 Markdown 하단의 관계도 주석에 상위 문서와 현재 문서의 역할을 적습니다. 하위 문서마다 `하위 문서 1`과 `문서 역할 1`처럼 경로와 역할을 같은 번호로 짝짓습니다. 맨 아래 한 줄에 `#태그 #태그` 형식으로 짧은 문서는 4~6개, 여러 주제를 다루는 문서는 7~12개를 권장합니다. 여러 단어는 하이픈으로 연결하고 본문이 바뀌면 관련 태그를 갱신합니다.
+
+## 프로젝트 문서 작성 기준
+
+- Compare the changes and their impact since the last recorded SHA and snapshot. If the baseline is absent or invalid, review the full scope. Follow the refresh procedure to review, build, validate, record the new baseline, and rebuild.
+- Markdown is the source. Generate HTML from it. Keep standalone pages for subtopics in this order: project structure, diagrams, implemented features, and writing guidance.
+- Keep the README's introduction, documentation links, framework structure, and implemented features. Put detailed environments and licensing in the documentation.
+- Keep table-of-contents, previous-page, and next-page navigation in place without a page reload, and preserve browser Back. Keep pages to three to five main rules and short examples where practical. Store detailed update history separately.
+- Put one item and its version on each environment or version row. Preserve detailed third-party asset lists, versions, and license distinctions in the environment and licensing chapters. Keep Mermaid role descriptions, edge labels, and feature divisions when summarizing diagrams.
+- For a request limited to refreshing documentation, avoid unsolicited game-code changes and do not create an automatic commit. Report the results and unverified items.
+
+<!-- 문서 관계도
+상위 문서: AGENTS.md
+문서 역할: Source, verification, and publishing
+하위 문서 1: docs/documentation/11-update-history.md
+문서 역할 1: Verification baseline and revision history
+-->
+
+#문서-갱신 #변경-감지 #태그-갱신 #HTML-빌드 #스냅샷 #다큐먼트-갱신 #GitHub-Pages-배포 #문서-관계와-검색-태그 #프로젝트-문서-작성-기준

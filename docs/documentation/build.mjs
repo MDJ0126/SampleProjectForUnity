@@ -1,3 +1,4 @@
+import {stripMarkdownTree} from '../../tools/markdown-tree.mjs';
 import { readdir, readFile, writeFile, access } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -41,6 +42,7 @@ function inline(text) {
   return escape(text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\u0000(\d+)\u0000/g, (_, i) => tokens[Number(i)]);
 }
 function render(source, id) {
+  source = stripMarkdownTree(source);
   const lines = source.replaceAll('\r', '').split('\n');
   const html = [];
   let i = 0, heading = 0;
@@ -92,7 +94,8 @@ function render(source, id) {
   return html.join('\n');
 }
 const instructionsSource = await readFile(resolve(root, instructionsFile), 'utf8');
-const instructionsTree = readDocumentTree(instructionsSource, files);
+const markdownSources = new Map(await Promise.all(files.map(async file => [file, await readFile(resolve(root, file), 'utf8')])));
+const instructionsTree = readDocumentTree(instructionsSource, files, markdownSources);
 const localizeLinks = text => text.replaceAll('](docs/documentation/', '](');
 const instructionsPreview = {
   title: 'AGENTS.md',
@@ -103,7 +106,7 @@ const instructionsPreview = {
 };
 const chapters = [];
 for (const file of files) {
-  const source = await readFile(resolve(root, file), 'utf8');
+  const source = markdownSources.get(file);
   await checkLinks(source, file);
   const title = /^# (.+)$/m.exec(source)?.[1] || file;
   const html = render(source, ids.get(file))

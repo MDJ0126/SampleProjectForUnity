@@ -12,6 +12,8 @@ const docs = 'docs/documentation';
 await mkdir(resolve(fixture, `${docs}/maintenance`), { recursive: true });
 await mkdir(resolve(fixture, `${docs}/vendor`), { recursive: true });
 await mkdir(resolve(fixture, 'Assets/Scripts'), { recursive: true });
+await mkdir(resolve(fixture, 'tools'), { recursive: true });
+for (const file of ['markdown-tree.mjs', 'markdown-tags.mjs']) await copyFile(resolve(source, '../../tools', file), resolve(fixture, 'tools', file));
 for (const file of ['build.mjs', 'document-map.mjs', 'favicon.svg', 'maintenance/refresh.mjs', 'maintenance/validate.mjs', 'maintenance/script-index.mjs', 'maintenance/csharp-highlight.mjs']) await copyFile(resolve(source, file), resolve(fixture, docs, file));
 for (const [file, content] of Object.entries({
   '00-start.md': '# Fixture introduction\n',

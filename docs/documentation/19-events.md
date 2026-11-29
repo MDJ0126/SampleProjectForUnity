@@ -34,3 +34,10 @@ private void OnChangedHp(StatusInfo statusInfo)
 ```
 
 현재 [FollowPawnInfo](../../Assets/Scripts/UI/HUD/FollowPawnInfo.cs)는 `SetPawn`에서 구독하고 `OnDisable`에서 해제한다. 위 예제는 작성 패턴이며 기존 구현과 같다는 뜻은 아니다. 실행은 미확인이다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/03-functions.md
+문서 역할: Subscription and cleanup
+-->
+
+#이벤트 #구독 #해제 #콜백 #이벤트-작성 #구독-해제-예제

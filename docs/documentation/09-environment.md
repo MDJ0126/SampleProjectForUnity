@@ -64,3 +64,12 @@ Unity 패키지와 서드파티 에셋에는 각 제작자가 정한 별도 라�
 ### 다이어그램 라이브러리
 
 문서에 포함된 Mermaid 11.12.0은 별도의 [MIT 라이선스 원문](vendor/mermaid.LICENSE)을 제공합니다. 해당 라이선스 파일을 라이브러리와 함께 보관합니다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/01-project.md
+문서 역할: Unity version and third-party assets
+하위 문서 1: docs/documentation/vendor/README.md
+문서 역할 1: Mermaid 배포 버전과 MIT 라이선스를 확인합니다.
+-->
+
+#환경 #라이선스 #Unity-버전 #서드파티 #환경과-라이선스 #외부-에셋 #직접-작성한-코드 #Unity-패키지와-외부-에셋 #다이어그램-라이브러리

@@ -12,3 +12,12 @@
   [SkillManager.cs](../../Assets/Scripts/InGame/Skill/SkillManager.cs), [BuffManager.cs](../../Assets/Scripts/InGame/Buff/BuffManager.cs), [StatusInfo.cs](../../Assets/Scripts/InGame/Status/StatusInfo.cs)
 
 공통 공격·장비·사망과 Behavior 교전은 [공통 전투](27-developed-combat.md), 실행 범위와 결과는 docs/verification/combat에서 확인합니다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/27-developed-combat.md
+문서 역할: Character possession and input
+하위 문서 1: docs/documentation/24-developed-hud.md
+문서 역할 1: On-screen information and state
+-->
+
+#캐릭터 #제어 #입력 #Possession #Pawn #캐릭터-플레이어-제어

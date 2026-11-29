@@ -24,3 +24,16 @@
 - SkillObject와 BuffSkill은 기존 확장 뼈대입니다. 소켓은 별도 스크립트 없이 Transform으로 설정합니다.
 
 전투와 Behavior·장비 예제는 [공통 전투](27-developed-combat.md), 실제 검사 근거는 docs/verification/combat에서 확인합니다.
+
+<!-- 문서 관계도
+상위 문서: AGENTS.md
+문서 역할: Implemented features and source references
+하위 문서 1: docs/documentation/26-developed-scene-ui.md
+문서 역할 1: Initialization and screen transitions
+하위 문서 2: docs/documentation/27-developed-combat.md
+문서 역할 2: Weapons, equipment, and AI
+하위 문서 3: docs/documentation/25-developed-tools.md
+문서 역할 3: Development tools and shared modules
+-->
+
+#구현-기능 #기능-목록 #소스-참조 #구현-기능과-소스 #현재-주의점

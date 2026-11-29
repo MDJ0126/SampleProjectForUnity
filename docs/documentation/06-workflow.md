@@ -9,3 +9,14 @@
 사용자 변경을 보존합니다. API·직렬화 이름을 일괄 변경하지 않습니다. 규칙이 바뀌면 Markdown도 수정하고 HTML을 다시 만듭니다.
 
 최신화는 [갱신 매뉴얼](10-updating.md)을 따릅니다.
+
+<!-- 문서 관계도
+상위 문서: AGENTS.md
+문서 역할: Planning and verification sequence
+하위 문서 1: docs/documentation/04-unity.md
+문서 역할 1: Editor and asset workflow
+하위 문서 2: docs/documentation/05-examples.md
+문서 역할 2: Examples and writing templates
+-->
+
+#작업-계획 #QA #검증 #작업-순서 #작업과-검증-절차

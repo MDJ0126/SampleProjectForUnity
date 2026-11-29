@@ -1,3 +1,5 @@
+import {readMarkdownTags,stripMarkdownTags,withMarkdownTags} from '../../../tools/markdown-tags.mjs';
+import {stripMarkdownTree} from '../../../tools/markdown-tree.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
@@ -89,7 +91,11 @@ if (command === 'status') {
   catch (error) { if (error.code !== 'ENOENT') throw error; details = ''; }
   const review = { updatedAt, timeZone: 'Asia/Seoul', mode, previousRevision: previous?.revision || null, revision: head, sourceCount, fileCount: Object.keys(files).length, note, unverified, uncommittedFiles, outsideScopeChanges, files };
   await writeFile(detailsPath, details + JSON.stringify(review) + '\n', 'utf8');
-  await writeFile(historyPath, history + entry, 'utf8');
+  const withoutTags = stripMarkdownTags(history);
+  const historyBody = stripMarkdownTree(withoutTags);
+  const metadata = withoutTags.match(/^<!-- 문서 관계도\r?\n[\s\S]*?^-->/m)?.[0];
+  const updatedHistory = historyBody.trimEnd() + entry + (metadata ? '\n' + metadata : '');
+  await writeFile(historyPath, withMarkdownTags(updatedHistory, readMarkdownTags(history)), 'utf8');
   await writeFile(statePath, JSON.stringify({ scopeVersion, revision: head, updatedAt, timeZone: 'Asia/Seoul', mode, note, unverified, uncommittedFiles, outsideScopeChanges, files }, null, 2) + '\n', 'utf8');
   console.log(`Recorded ${mode} review at ${head}. Rebuild and validate the history page before reporting completion.`);
 }

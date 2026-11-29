@@ -54,3 +54,10 @@ SceneFlowEditorVerification.BuildAndVerify는 저장된 에셋을 빌드하고 �
 ```
 
 시작 씬 이름 하위에 results.json과 실제 렌더 캡처를 저장합니다. Editor 배치 검사는 캡처를 생략하고 그래픽 플레이어에서 실제 화면을 검증합니다. 검사 없이 일반 실행하면 자동 QA는 수행하지 않습니다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/08-features.md
+문서 역할: Initialization and screen transitions
+-->
+
+#씬-전환 #씬-초기화 #화면-전환 #UI #Awake #씬-전환과-UI-관리 #실행과-편집 #씬과-화면의-소유권 #버튼-연결-예 #검증-실행

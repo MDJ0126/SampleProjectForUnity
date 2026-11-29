@@ -13,3 +13,10 @@ copied.damage = 20;
 ```
 
 copied 변경은 original의 int 필드와 별개입니다. 예제 실행은 미확인입니다.
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/12-class.md
+문서 역할: Value types and copy semantics
+-->
+
+#구조체 #값-타입 #복사 #CSharp #Struct-작성

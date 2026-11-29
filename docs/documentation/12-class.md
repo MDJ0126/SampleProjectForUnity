@@ -24,3 +24,14 @@ public class ExampleCounter
     }
 }
 ```
+
+<!-- 문서 관계도
+상위 문서: docs/documentation/02-naming.md
+문서 역할: Responsibilities and state
+하위 문서 1: docs/documentation/13-struct.md
+문서 역할 1: Value types and copy semantics
+하위 문서 2: docs/documentation/18-enum.md
+문서 역할 2: States and serialized values
+-->
+
+#클래스 #책임 #상태 #CSharp #Class-작성

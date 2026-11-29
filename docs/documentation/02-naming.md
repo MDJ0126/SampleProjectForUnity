@@ -28,3 +28,16 @@ public bool CanJump()
 이 예시는 이름 형태를 설명합니다. 실제 점프 조건을 뜻하지 않습니다.
 
 기존 예외는 보존합니다: Initalize, PawnInfoAnchor, private Inspector 필드. 이름 변경 전 호출부·override·씬·프리팹을 확인합니다. 네임스페이스는 주변 코드에 맞춥니다.
+
+<!-- 문서 관계도
+상위 문서: AGENTS.md
+문서 역할: Naming and code conventions
+하위 문서 1: docs/documentation/12-class.md
+문서 역할 1: Responsibilities and state
+하위 문서 2: docs/documentation/03-functions.md
+문서 역할 2: Inputs, failure, and state changes
+하위 문서 3: NamingConvention.md
+문서 역할 3: C#과 Unity의 이름 규칙을 확인합니다.
+-->
+
+#네이밍-컨벤션 #CSharp #명명-규칙 #코드-스타일 #bool-이름-예시
